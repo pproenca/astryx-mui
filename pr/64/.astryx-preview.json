@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "repository": "pproenca/astryx-mui",
+  "pullRequest": {
+    "number": 64,
+    "headSha": "bc52deb9065a81babdfdf1f61a27de4462cf5bb8",
+    "headRef": "dependabot/github_actions/dot-github/actions/setup/github-actions-d025278e10",
+    "headRepository": "pproenca/astryx-mui",
+    "headRepositoryId": "1387564506"
+  },
+  "sourceRun": {
+    "id": 46645832920,
+    "attempt": 1,
+    "conclusion": "failure"
+  },
+  "targets": {
+    "storybook": {
+      "available": false,
+      "path": "pr/64/",
+      "indexSha256": null
+    },
+    "sandbox": {
+      "available": false,
+      "path": "pr/64/sandbox/",
+      "indexSha256": null
+    }
+  }
+}
